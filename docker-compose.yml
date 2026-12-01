@@ -1,0 +1,35 @@
+services:
+  # Main bot + API + in-process worker service
+  clipper-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: telegram_video_clipper
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - WORKER_MODE=in_process
+      - MAX_CONCURRENT_JOBS=1
+      - FFMPEG_PRESET=ultrafast
+      - WHISPER_MODEL=tiny
+    volumes:
+      - clipper_data:/app/storage
+
+  # Optional standalone worker service (enable when scaling onto high-spec host)
+  # clipper-worker:
+  #   build:
+  #     context: .
+  #     dockerfile: Dockerfile
+  #   command: ["python", "main.py", "worker"]
+  #   restart: unless-stopped
+  #   environment:
+  #     - DATABASE_URL=sqlite+aiosqlite:///storage/clipper.db
+  #   volumes:
+  #     - clipper_data:/app/storage
+
+volumes:
+  clipper_data:
+    driver: local

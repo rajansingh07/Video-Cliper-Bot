@@ -1,0 +1,140 @@
+# ==============================================================================
+# Telegram AI Multi-Modal Video Clipper Configuration
+# All algorithm weights, clip lengths, thresholds, and routing rules live here.
+# ==============================================================================
+
+system:
+  temp_storage_dir: "storage/temp"
+  retention_hours: 2
+  max_video_duration_seconds: 3600  # 1 hour max
+  max_file_size_mb: 1000            # 1 GB
+  max_concurrent_jobs: 1            # Sequential queue for Railway 512MB-1GB RAM
+
+whisper:
+  model_name: "tiny"                # tiny or small for low memory
+  device: "cpu"
+  compute_type: "int8"
+  vad_filter: true
+
+probe:
+  sample_positions: [0.10, 0.35, 0.60, 0.85]
+  sample_duration_seconds: 30
+
+router:
+  min_fit_threshold: 0.50           # Best fit score < 0.5 -> ensemble
+  top_2_gap_threshold: 0.12         # Top-2 gap < 0.12 -> run top 2 and merge
+  validation:
+    min_clips_required: 3
+    min_score_spread: 0.10          # max_score - min_score must be > 0.10
+
+algorithms:
+  speech_story:
+    display_name: "Podcast / Speech Story"
+    min_duration: 20.0
+    max_duration: 60.0
+    target_duration: 35.0
+    weights:
+      text: 0.50
+      audio: 0.30
+      visual: 0.20
+      retention: 0.00
+    fit_conditions:
+      min_speech_ratio: 0.55
+      min_wpm: 100.0
+
+  action_audio:
+    display_name: "Gaming / Action / Livestream"
+    min_duration: 15.0
+    max_duration: 45.0
+    target_duration: 25.0
+    weights:
+      audio: 0.45
+      visual: 0.40
+      text: 0.15
+      retention: 0.00
+    fit_conditions:
+      min_motion_mean: 0.30
+      min_audio_peak_density: 3.5
+
+  tutorial_steps:
+    display_name: "Tutorial / Instructional"
+    min_duration: 25.0
+    max_duration: 75.0
+    target_duration: 45.0
+    weights:
+      text: 0.45
+      visual: 0.35
+      audio: 0.20
+      retention: 0.00
+    fit_conditions:
+      min_speech_ratio: 0.40
+      has_step_keywords: true
+
+  visual_music:
+    display_name: "Music / Montage"
+    min_duration: 15.0
+    max_duration: 35.0
+    target_duration: 20.0
+    weights:
+      audio: 0.50
+      visual: 0.40
+      text: 0.10
+      retention: 0.00
+    fit_conditions:
+      min_music_ratio: 0.40
+      max_speech_ratio: 0.30
+
+  ensemble:
+    display_name: "Multi-Modal Ensemble"
+    min_duration: 20.0
+    max_duration: 60.0
+    target_duration: 30.0
+    weights:
+      text: 0.35
+      audio: 0.30
+      visual: 0.25
+      retention: 0.10
+
+ensemble:
+  support_rule_min_signals: 2
+  support_rule_signal_threshold: 0.40
+  high_score_override_threshold: 0.85
+
+candidates:
+  peak_distance_seconds: 12
+  peak_prominence: 0.12
+  nms_iou_threshold: 0.30
+  diversity_lambda: 0.65            # MMR cosine diversity parameter
+  target_clip_count: 5
+
+llm_rerank:
+  enabled: true
+  provider: "openai_compatible"     # openai_compatible | anthropic | mock
+  model: "gpt-4o-mini"
+  api_key_env: "OPENAI_API_KEY"
+  base_url: "https://api.openai.com/v1"
+  temperature: 0.1
+  batch_size: 8
+  attach_keyframes_threshold_speech: 0.35
+  num_keyframes: 3
+
+# Optional SLM Reranker (Qwen2.5-0.5B-Instruct Q4_K_M)
+provider: local_slm          # local_slm | hosted_api
+slm_enabled: true
+slm_path: models/qwen2.5-0.5b-instruct-q4_k_m.gguf
+slm_weight: 0.25
+slm_max_candidates: 10
+slm_max_words: 140
+slm_min_free_mb: 700
+hosted_api:
+  base_url: ""
+  model: ""
+  api_key_env: "LLM_API_KEY"
+
+render:
+  aspect_ratio: "9:16"
+  crop_mode: "blurred_background"   # blurred_background | center_crop
+  resolution: 720
+  crf: 23
+  preset: "ultrafast"
+  subtitles_style: "yellow_highlight"

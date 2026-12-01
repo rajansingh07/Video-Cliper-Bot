@@ -1,0 +1,2 @@
+"""AI highlight detection module."""
+

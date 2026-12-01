@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Why do ninety percent of creators fail in their first month? The secret is they ignore the first three seconds. If you hook viewers with a high-stakes question immediately, your retention doubles and your views explode.",
+    "evaluation": {
+      "hook": 5,
+      "standalone": 4,
+      "payoff": 4,
+      "reject": false
+    }
+  },
+  {
+    "text": "Hey what is up everybody, welcome back to the daily vlog, before we get started make sure to hit that subscribe button, and today's video is sponsored by NordVPN, check out the link down in the description below...",
+    "evaluation": {
+      "hook": 1,
+      "standalone": 1,
+      "payoff": 1,
+      "reject": true
+    }
+  }
+]

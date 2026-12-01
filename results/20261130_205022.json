@@ -1,0 +1,240 @@
+{
+  "timestamp": "20261130_205022",
+  "config_path": "config.yaml",
+  "labels_path": "benchmark\\labels.json",
+  "overall": {
+    "total_ground_truth": 15,
+    "top5_hits": 15,
+    "top5_hit_rate": 1.0,
+    "mean_boundary_error_seconds": 3.37,
+    "quality_gate_pass_percentage": 1.0,
+    "total_predicted_clips": 15,
+    "total_quality_gate_passes": 15
+  },
+  "by_category": {
+    "podcast": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 4.36,
+      "quality_gate_pass_pct": 1.0
+    },
+    "interview": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 4.28,
+      "quality_gate_pass_pct": 1.0
+    },
+    "lecture": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 3.03,
+      "quality_gate_pass_pct": 1.0
+    },
+    "tutorial": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 4.79,
+      "quality_gate_pass_pct": 1.0
+    },
+    "motivational": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 3.28,
+      "quality_gate_pass_pct": 1.0
+    },
+    "gaming": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 2.09,
+      "quality_gate_pass_pct": 1.0
+    },
+    "livestream": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 2.05,
+      "quality_gate_pass_pct": 1.0
+    },
+    "music": {
+      "ground_truth_count": 1,
+      "hits_top5": 1,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 2.76,
+      "quality_gate_pass_pct": 1.0
+    }
+  },
+  "predictions": {
+    "bench_podcast_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 17.67,
+        "end": 35.59,
+        "duration": 17.92,
+        "score": 0.819,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Here is the brutal truth nobody talks about. If you depend purely on algorithmic..."
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 84.87,
+        "end": 117.5,
+        "duration": 32.63,
+        "score": 0.78,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "The biggest mistake is selling courses too early. You need proof of work before ..."
+      }
+    ],
+    "bench_interview_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 135.0,
+        "end": 170.5,
+        "duration": 35.5,
+        "score": 0.775,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Then I realized that speed without cohesion is fatal. So basically, culture is n..."
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 18.0,
+        "end": 36.38,
+        "duration": 18.38,
+        "score": 0.773,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "What was the single hardest decision you made during the turn-around? When we ha..."
+      }
+    ],
+    "bench_lecture_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 143.07,
+        "end": 178.5,
+        "duration": 35.43,
+        "score": 0.792,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Remember this fundamental equation whenever you model systems."
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 29.07,
+        "end": 60.5,
+        "duration": 31.43,
+        "score": 0.79,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "In linear progression, one plus one is always two. But in exponential dynamics, ..."
+      }
+    ],
+    "bench_tutorial_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 25.74,
+        "end": 49.5,
+        "duration": 23.76,
+        "score": 0.794,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Never commit secrets directly to your repository."
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 98.42,
+        "end": 133.5,
+        "duration": 35.08,
+        "score": 0.794,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "What happens when your traffic spikes ten-fold? Without backpressure, your serve..."
+      }
+    ],
+    "bench_motivational_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 96.27,
+        "end": 126.5,
+        "duration": 30.23,
+        "score": 0.795,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "You need to know that your future self is relying on what you do right now."
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 13.87,
+        "end": 43.5,
+        "duration": 29.63,
+        "score": 0.772,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Motivation is a fair-weather friend that disappears when things get difficult."
+      }
+    ],
+    "bench_gaming_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 36.35,
+        "end": 63.5,
+        "duration": 27.15,
+        "score": 0.778,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Oh my goodness, did you see that triple headshot?"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 115.0,
+        "end": 148.5,
+        "duration": 33.5,
+        "score": 0.766,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "The secret was holding the off-angle. That is how you turn a lost round into a v..."
+      }
+    ],
+    "bench_livestream_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 44.83,
+        "end": 74.5,
+        "duration": 29.67,
+        "score": 0.781,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "What would I do if I had to start completely from scratch?"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 131.37,
+        "end": 166.5,
+        "duration": 35.13,
+        "score": 0.779,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Master one high-leverage skill, publish your work publicly every day, and never ..."
+      }
+    ],
+    "bench_music_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 38.02,
+        "end": 66.5,
+        "duration": 28.48,
+        "score": 0.764,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "When the bass drops, the entire energy shifts. Listen closely to the transition ..."
+      }
+    ]
+  }
+}

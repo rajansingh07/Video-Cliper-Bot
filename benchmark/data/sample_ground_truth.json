@@ -1,0 +1,39 @@
+{
+  "dataset": [
+    {
+      "video_id": "sample_podcast_01",
+      "category": "podcast",
+      "duration": 180.0,
+      "ground_truth_highlights": [
+        {"start": 10.0, "end": 45.0, "label": "The opening retention hook"},
+        {"start": 85.0, "end": 120.0, "label": "Contrarian marketing insight"}
+      ]
+    },
+    {
+      "video_id": "sample_gaming_01",
+      "category": "gaming",
+      "duration": 200.0,
+      "ground_truth_highlights": [
+        {"start": 35.0, "end": 65.0, "label": "Clutch 1v3 victory"},
+        {"start": 140.0, "end": 175.0, "label": "Explosive surprise defeat"}
+      ]
+    },
+    {
+      "video_id": "sample_tutorial_01",
+      "category": "tutorial",
+      "duration": 240.0,
+      "ground_truth_highlights": [
+        {"start": 20.0, "end": 60.0, "label": "Step 1: Configuration setup"},
+        {"start": 120.0, "end": 165.0, "label": "Step 2: Execution and debugging"}
+      ]
+    },
+    {
+      "video_id": "sample_music_01",
+      "category": "music",
+      "duration": 150.0,
+      "ground_truth_highlights": [
+        {"start": 40.0, "end": 65.0, "label": "Chorus beat drop climax"}
+      ]
+    }
+  ]
+}

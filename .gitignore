@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local LLM model weights (auto-downloaded at runtime)
+*.gguf
+models/*.gguf
+models/.cache/
+
+# Temporary storage & media files
+storage/temp/
+storage/uploads/
+storage/clips/
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.srt
+*.ass
+*.vtt
+
+# SQLite databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment variables & secrets
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS specific
+.DS_Store
+Thumbs.db
+

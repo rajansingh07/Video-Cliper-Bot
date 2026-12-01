@@ -1,0 +1,267 @@
+{
+  "timestamp": "20261130_204825",
+  "config_path": "config.yaml",
+  "labels_path": "benchmark\\labels.json",
+  "overall": {
+    "total_ground_truth": 15,
+    "top5_hits": 13,
+    "top5_hit_rate": 0.8667,
+    "mean_boundary_error_seconds": 3.78,
+    "quality_gate_pass_percentage": 0.4,
+    "total_predicted_clips": 15,
+    "total_quality_gate_passes": 6
+  },
+  "by_category": {
+    "podcast": {
+      "ground_truth_count": 2,
+      "hits_top5": 1,
+      "hit_rate_top5": 0.5,
+      "mean_boundary_error_sec": 4.72,
+      "quality_gate_pass_pct": 0.5
+    },
+    "interview": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 3.79,
+      "quality_gate_pass_pct": 0.5
+    },
+    "lecture": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 2.66,
+      "quality_gate_pass_pct": 0.5
+    },
+    "tutorial": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 5.63,
+      "quality_gate_pass_pct": 0.5
+    },
+    "motivational": {
+      "ground_truth_count": 2,
+      "hits_top5": 1,
+      "hit_rate_top5": 0.5,
+      "mean_boundary_error_sec": 4.92,
+      "quality_gate_pass_pct": 0.5
+    },
+    "gaming": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 4.12,
+      "quality_gate_pass_pct": 0.5
+    },
+    "livestream": {
+      "ground_truth_count": 2,
+      "hits_top5": 2,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 1.0,
+      "quality_gate_pass_pct": 0.0
+    },
+    "music": {
+      "ground_truth_count": 1,
+      "hits_top5": 1,
+      "hit_rate_top5": 1.0,
+      "mean_boundary_error_sec": 3.0,
+      "quality_gate_pass_pct": 0.0
+    }
+  },
+  "predictions": {
+    "bench_podcast_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 22.52,
+        "end": 36.65,
+        "duration": 14.13,
+        "score": 0.832,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Instead, building a dedicated distribution channel changes everything. That is w..."
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 82.5,
+        "end": 117.5,
+        "duration": 35.0,
+        "score": 0.771,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      }
+    ],
+    "bench_interview_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 135.5,
+        "end": 170.5,
+        "duration": 35.0,
+        "score": 0.775,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 16.49,
+        "end": 40.37,
+        "duration": 23.88,
+        "score": 0.767,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "The problem was not competence, it was philosophical alignment. Suddenly everyon..."
+      }
+    ],
+    "bench_lecture_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 143.5,
+        "end": 178.5,
+        "duration": 35.0,
+        "score": 0.792,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 27.14,
+        "end": 60.5,
+        "duration": 33.36,
+        "score": 0.783,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Remember this fundamental equation whenever you model systems."
+      }
+    ],
+    "bench_tutorial_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 17.6,
+        "end": 38.06,
+        "duration": 20.46,
+        "score": 0.799,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "Never commit secrets directly to your repository. Second, configure streaming co..."
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 98.5,
+        "end": 133.5,
+        "duration": 35.0,
+        "score": 0.794,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      }
+    ],
+    "bench_motivational_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 16.49,
+        "end": 31.79,
+        "duration": 15.3,
+        "score": 0.825,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "True discipline is showing up when every fiber of your being wants to quit. You ..."
+      },
+      {
+        "candidate_id": "candidate_2",
+        "start": 91.5,
+        "end": 126.5,
+        "duration": 35.0,
+        "score": 0.779,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      }
+    ],
+    "bench_gaming_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 113.5,
+        "end": 148.5,
+        "duration": 35.0,
+        "score": 0.755,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 17.0,
+        "end": 63.5,
+        "duration": 46.5,
+        "score": 0.708,
+        "passes_quality_gate": true,
+        "gate_issues": [],
+        "text": "The secret was holding the off-angle. That is how you turn a lost round into a v..."
+      }
+    ],
+    "bench_livestream_01": [
+      {
+        "candidate_id": "candidate_2",
+        "start": 131.5,
+        "end": 166.5,
+        "duration": 35.0,
+        "score": 0.779,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      },
+      {
+        "candidate_id": "candidate_1",
+        "start": 39.5,
+        "end": 74.5,
+        "duration": 35.0,
+        "score": 0.761,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      }
+    ],
+    "bench_music_01": [
+      {
+        "candidate_id": "candidate_1",
+        "start": 31.5,
+        "end": 66.5,
+        "duration": 35.0,
+        "score": 0.733,
+        "passes_quality_gate": false,
+        "gate_issues": [
+          "No speech or text present in candidate",
+          "Missing terminal punctuation at clip end ('')"
+        ],
+        "text": ""
+      }
+    ]
+  }
+}
